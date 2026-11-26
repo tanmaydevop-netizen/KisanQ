@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KisanQ - Smart Procurement</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<header class="header">
+
+    <div class="logo">
+        <span>🌾</span>
+        KisanQ
+    </div>
+
+    <div class="profile">
+        <div class="notification">🔔</div>
+
+        <div class="avatar">
+            👨‍🌾
+        </div>
+
+        <div>
+            <strong>Rajesh Kumar</strong>
+        </div>
+    </div>
+
+</header>
+
+
+
+<main class="container">
+
+    <div class="welcome">
+        <h1>Good Morning, Rajesh 👋</h1>
+        <p>Your procurement journey at a glance</p>
+    </div>
+
+
+    <!-- STATISTICS -->
+    <section class="stats">
+
+        <div class="card">
+
+            <div class="stat-title">
+                🎟 MY TOKEN
+            </div>
+
+            <div class="stat-value green">
+                KQ-1042
+            </div>
+
+            <p>10:00 AM – 11:00 AM</p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="stat-title">
+                👥 QUEUE POSITION
+            </div>
+
+            <div class="stat-value">
+                #5
+            </div>
+
+            <p>4 farmers ahead</p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="stat-title">
+                ⏱ ESTIMATED WAIT
+            </div>
+
+            <div class="stat-value orange">
+                ~32 min
+            </div>
+
+            <p>Based on current queue</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN CONTENT -->
+    <section class="content">
+
+
+        <!-- LIVE QUEUE -->
+        <div class="card">
+
+            <h2 class="section-title">
+                👥 Live Procurement Queue
+            </h2>
+
+
+            <div class="queue-item">
+
+                <span class="token">KQ-1038</span>
+
+                <span class="status processing">
+                    Processing
+                </span>
+
+            </div>
+
+
+            <div class="queue-item">
+
+                <span class="token">KQ-1039</span>
+
+                <span class="status processing">
+                    Processing
+                </span>
+
+            </div>
+
+
+            <div class="queue-item">
+
+                <span class="token">KQ-1040</span>
+
+                <span class="status waiting">
+                    Waiting
+                </span>
+
+            </div>
+
+
+            <div class="queue-item">
+
+                <span class="token">KQ-1041</span>
+
+                <span class="status waiting">
+                    Waiting
+                </span>
+
+            </div>
+
+
+            <div class="queue-item">
+
+                <span class="token">
+                    ▶ KQ-1042 (YOU)
+                </span>
+
+                <span class="status you">
+                    Your Turn Soon
+                </span>
+
+            </div>
+
+        </div>
+
+
+        
+        <div class="card qr-box">
+
+            <h2 class="section-title">
+                🎟 Your QR Token
+            </h2>
+
+            <div class="qr">
+
+                <div></div><div></div><div></div><div></div>
+                <div></div><div></div><div></div><div></div>
+
+                <div></div><div></div><div></div><div></div>
+                <div></div><div></div><div></div><div></div>
+
+                <div></div><div></div><div></div><div></div>
+                <div></div><div></div><div></div><div></div>
+
+                <div></div><div></div><div></div><div></div>
+                <div></div><div></div><div></div><div></div>
+
+                <div></div><div></div><div></div><div></div>
+                <div></div><div></div><div></div><div></div>
+
+                <div></div><div></div><div></div><div></div>
+                <div></div><div></div><div></div><div></div>
+
+                <div></div><div></div><div></div><div></div>
+                <div></div><div></div><div></div><div></div>
+
+                <div></div><div></div><div></div><div></div>
+                <div></div><div></div><div></div><div></div>
+
+            </div>
+
+            <div class="token-number">
+                KQ-1042
+            </div>
+
+            <p>Dadri Procurement Centre</p>
+            <p>10:00 AM – 11:00 AM</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- AI RECOMMENDATION -->
+    <section class="card ai-card">
+
+        <div class="ai-title">
+            🤖 AI Smart Slot Recommendation
+        </div>
+
+        <p>
+            Based on current centre load and expected arrivals,
+            KisanQ recommends:
+        </p>
+
+        <div class="ai-recommendation">
+            Tomorrow · 11:00 AM – 12:00 PM
+        </div>
+
+        <div class="ai-info">
+            🟢 Low Centre Load &nbsp; | &nbsp;
+            ⏱ Expected Wait: ~12 minutes
+        </div>
+
+        <button class="button" onclick="bookSlot()">
+            BOOK RECOMMENDED SLOT
+        </button>
+
+    </section>
+
+
+    <!-- CURRENT BOOKING -->
+    <section class="card booking">
+
+        <h2 class="section-title">
+            📋 Current Procurement
+        </h2>
+
+        <div class="booking-info">
+
+            <div class="info-box">
+
+                <div class="info-label">
+                    CROP
+                </div>
+
+                <div class="info-value">
+                    Wheat 🌾
+                </div>
+
+            </div>
+
+
+            <div class="info-box">
+
+                <div class="info-label">
+                    QUANTITY
+                </div>
+
+                <div class="info-value">
+                    25 Quintal
+                </div>
+
+            </div>
+
+
+            <div class="info-box">
+
+                <div class="info-label">
+                    CENTRE
+                </div>
+
+                <div class="info-value">
+                    Dadri Procurement Centre
+                </div>
+
+            </div>
+
+
+            <div class="info-box">
+
+                <div class="info-label">
+                    PAYMENT STATUS
+                </div>
+
+                <div class="info-value green">
+                    ● Processing
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+    <script src="script.js"></script>
+</body>
+</html>
+<!-- Developed By Abhay Kumar Gupta -->
